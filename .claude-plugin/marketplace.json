@@ -1,0 +1,23 @@
+{
+  "name": "only-english",
+  "owner": {
+    "name": "tumblecat44"
+  },
+  "metadata": {
+    "description": "English learning tools for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "english-only",
+      "source": {
+        "source": "github",
+        "repo": "tumblecat44/only-english"
+      },
+      "description": "Blocks Korean input and reviews your English at the end of every response.",
+      "version": "1.0.0",
+      "author": {
+        "name": "tumblecat44"
+      }
+    }
+  ]
+}
