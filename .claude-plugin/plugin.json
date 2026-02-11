@@ -1,0 +1,10 @@
+{
+  "name": "english-only",
+  "description": "Blocks Korean input and reviews your English at the end of every response. Learn English by using Claude Code!",
+  "version": "1.0.0",
+  "author": {
+    "name": "dgsw67"
+  },
+  "license": "MIT",
+  "keywords": ["english", "learning", "korean", "language-practice", "hook"]
+}
